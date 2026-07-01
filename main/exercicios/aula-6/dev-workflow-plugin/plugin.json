@@ -1,0 +1,23 @@
+{
+  "name": "dev-workflow-plugin",
+  "version": "0.1.0",
+  "description": "Dev Workflow Plugin — empacota os workflows de qualidade, segurança, debugging e governança do Módulo 3 (IH-261).",
+  "author": "TODO: nome do aluno",
+  "claude_code_version": ">=2.1",
+  "commands": [
+    ".claude/commands/review.md",
+    ".claude/commands/pr-ready.md",
+    ".claude/commands/fix-and-test.md"
+  ],
+  "skills": [],
+  "hooks": {
+    "PreToolUse": "hooks/check-secrets.sh",
+    "PostToolUse": "hooks/format-on-save.sh"
+  },
+  "mcp": [],
+  "requires_confirmation": [
+    "filesystem write outside exercicios/",
+    "github push",
+    "delete operations"
+  ]
+}

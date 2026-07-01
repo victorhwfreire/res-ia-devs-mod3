@@ -1,0 +1,57 @@
+# CLAUDE.md (versão inflada — exercício de curadoria da Aula 5)
+#
+# Este arquivo tem 240+ linhas e viola as boas práticas de CLAUDE.md.
+# O exercício da Aula 5 é curar este arquivo para ≤ 150 linhas,
+# delegando o detalhe a arquivos em agent_docs/.
+#
+# NOTA: o bug-smith vai inflar este arquivo com regras redundantes,
+# conflitantes e excessivamente detalhadas antes do exercício.
+# O que está aqui é o stub inicial com a estrutura do arquivo inflado.
+
+## O que é este projeto
+
+<!-- TODO: bug-smith infla aqui -->
+
+## Ferramenta base
+
+<!-- TODO: bug-smith infla aqui -->
+
+## Regras de código
+
+<!-- TODO: bug-smith adiciona 50+ regras detalhadas aqui — muitas redundantes -->
+
+## Regras de nomenclatura
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de commit
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de segurança
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de performance
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de documentação
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de teste
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de deploy
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui -->
+
+## Regras de revisão de código
+
+<!-- TODO: bug-smith adiciona regras detalhadas aqui — duplica o que já está em regras de código -->
+
+## Histórico de decisões
+
+<!-- TODO: bug-smith adiciona ADRs longos inline aqui — deveria estar em agent_docs/ -->

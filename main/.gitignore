@@ -1,0 +1,58 @@
+# Claude Code
+.claude/cache/
+.claude/tmp/
+*.claude-session
+
+# Node / JavaScript
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+coverage/
+*.tsbuildinfo
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+.eggs/
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+htmlcov/
+
+# Java / JVM
+target/
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+
+# Editores e IDEs
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# Ambiente
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Artefatos de build genéricos
+*.log
+*.tmp
+out/
+tmp/
